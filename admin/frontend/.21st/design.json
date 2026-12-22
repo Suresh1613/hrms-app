@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "project": {
+    "name": "cgs-hrms-admin-portal",
+    "stack": [
+      "react",
+      "tailwind-v4",
+      "vite"
+    ],
+    "productType": "HR management (HRMS) web app"
+  },
+  "decisions": [
+    {
+      "date": "2026-12-16",
+      "decision": "Replace claymorphism with the Halcyon system built from 21st.dev Dashboard Shell (isaiahbjork) and Command Palette (vovalopuh13)",
+      "requestedBy": "user",
+      "notes": "Warm-neutral light default + true-neutral dark, single orange accent, hairline borders, mono tabular figures. Rules: .claude/skills/halcyon-ui/SKILL.md"
+    }
+  ],
+  "design": {
+    "colorMode": "light+dark",
+    "colors": {
+      "--background": {
+        "value": "#f7f3ea",
+        "source": "src/index.css"
+      },
+      "--card": {
+        "value": "#fffcf6",
+        "source": "src/index.css"
+      },
+      "--panel": {
+        "value": "#f8f2e7",
+        "source": "src/index.css"
+      },
+      "--foreground": {
+        "value": "#171717",
+        "source": "src/index.css"
+      },
+      "--border": {
+        "value": "#eee6db",
+        "source": "src/index.css"
+      },
+      "--primary": {
+        "value": "#ec7d43",
+        "source": "src/index.css"
+      },
+      "--success": {
+        "value": "#2f9e6b",
+        "source": "src/index.css"
+      },
+      "--warning": {
+        "value": "#c98a1b",
+        "source": "src/index.css"
+      },
+      "--danger": {
+        "value": "#d4553a",
+        "source": "src/index.css"
+      },
+      "--info": {
+        "value": "#3b7fc4",
+        "source": "src/index.css"
+      }
+    },
+    "radii": {
+      "surface": "16px",
+      "control": "9px",
+      "chip": "6px"
+    }
+  }
+}

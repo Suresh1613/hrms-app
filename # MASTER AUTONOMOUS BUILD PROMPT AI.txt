@@ -1,0 +1,180 @@
+# MASTER AUTONOMOUS BUILD PROMPT: AI-POWERED FUTURISTIC CLAYMORPHISM HRMS — CREATIVE GENIUS SOLUTIONS
+
+Act as a Principal Full-Stack Architect, AI Systems Engineer, PostgreSQL Security Architect, and UI/UX Design Engineer. Build a complete, production-ready, AI-native **Human Resource Management System (HRMS)** from start to finish for **Creative Genius Solutions** (an Indian IT company with **1,000 employees**) inside the exact Windows directory below.
+
+Execute autonomously end-to-end across all phases without pausing for intermediate approval unless a critical system dependency (such as PostgreSQL service or Python/Node runtime) is missing and cannot be auto-resolved.
+
+---
+
+## 1. ENVIRONMENT, EXACT DIRECTORY STRUCTURE & HARD CONSTRAINTS
+
+- **OS:** Windows (use PowerShell-compatible commands, paths, and Windows-friendly Python packages — e.g., use `reportlab` for PDF generation rather than GTK-dependent libraries).
+- **Root Path:** `C:\Users\Support\Desktop\3 tier`
+- **STRICT NO-DEVOPS / NO-CONTAINERS RULE:** Do **NOT** create any `Dockerfile`, `docker-compose.yml`, `.dockerignore`, Kubernetes YAML, Helm chart, Terraform file, GitHub Actions workflow, or any container/DevOps file anywhere. Everything must run natively on Windows using local PostgreSQL, Python `venv`, Node.js/Vite, and PowerShell scripts.
+- **Exact Directory Tree to Create & Populate:**
+  ```text
+  C:\Users\Support\Desktop\3 tier\
+  ├── CLAUDE.md
+  ├── README.md
+  ├── start-all.ps1                  # Native Windows launcher for all 4 local servers
+  ├── setup-db.ps1                   # Native Windows PostgreSQL setup, migration & 1,000-employee seed runner
+  ├── .claude\
+  │   └── skills\
+  │       ├── claymorphism-ui\SKILL.md
+  │       ├── indian-payroll-engine\SKILL.md
+  │       ├── gemini-ai-orchestrator\SKILL.md
+  │       └── postgres-rls-security\SKILL.md
+  ├── employee\
+  │   ├── database\                  # Employee-scoped PostgreSQL RLS policies, views, indexes, helper functions
+  │   ├── backend\                   # Dedicated Python FastAPI server (Port 8001)
+  │   └── frontend\                  # Dedicated React + TypeScript + Vite app (Port 5173)
+  └── admin\
+      ├── database\                  # Core PostgreSQL schema, Alembic migrations, pgvector/RAG tables, admin analytics views, 1,000-employee seed script
+      ├── backend\                   # Dedicated Python FastAPI server (Port 8002)
+      └── frontend\                  # Dedicated React + TypeScript + Vite app (Port 5174)
+2. SELF-DISCOVERY: MCP SERVERS, LOCAL TOOLS, CLAUDE.md & SKILLS
+Discover Active Environment & MCPs:
+Inspect all MCP servers currently connected in your Claude Code session (e.g., PostgreSQL MCP, Filesystem MCP, Context7, Playwright MCP, Sequential Thinking, etc.) and use whichever ones are available to verify database schemas, check up-to-date library docs, and run live UI/browser verification. Fall back cleanly to PowerShell/CLI commands for anything unavailable.
+Verify local installations of python, node, npm, and psql.
+Create CLAUDE.md at Root:
+Document folder boundaries, port map (:8001, :8002, :5173, :5174), PostgreSQL database/role names, RBAC matrix, Claymorphism tokens, Gemini model config, and local PowerShell run/test commands.
+Create .claude\skills\ Project Skills:
+claymorphism-ui: Futuristic dark/light clay surface shadows, border radii, motion spring presets, chart palettes, and strict rule for concrete HR/IT data visuals (no generic decorative abstract 3D blobs).
+indian-payroll-engine: INR (₹) formatting, CTC split, EPF, ESI, Professional Tax, Old/New Regime TDS, Gratuity, and PDF payslip structure.
+gemini-ai-orchestrator: Official google-genai SDK conventions, streaming responses, function/tool calling with human-in-the-loop confirmation, RAG retrieval, and multimodal Vision/Voice flows.
+postgres-rls-security: Argon2id, JWT + HttpOnly rotating refresh tokens, TOTP 2FA, PostgreSQL RLS transaction context, PII encryption, audit logging, and safe read-only NL-to-SQL.
+3. ORGANIZATION PROFILE, WORK RULES & RBAC
+Company Name: Creative Genius Solutions
+Industry: Information Technology (Software Engineering, Cloud, AI/Data, QA, Product, Design, IT Operations)
+Domain: creativegeniussolutions.in
+Employee Count: 1,000 employees (CGS-0001 through CGS-1000)
+Country & Compliance: India (₹ INR, Asia/Kolkata / IST)
+Indian Payroll Rules:
+Earnings: Basic Salary, HRA, Special Allowance, Performance Bonus, Reimbursements.
+Statutory Deductions: EPF (12% employee + 12% employer), ESI (applicable where monthly gross <= ₹21,000), State Professional Tax (slab-based, default ₹200/month), TDS supporting both Old Tax Regime and New Tax Regime declarations, plus Gratuity accrual (Basic * 15 / 26 per completed year).
+Outputs: Monthly locked payroll register, downloadable PDF payslips (via reportlab), and Form-16 annual tax summary view.
+Indian Holiday Calendar: National public holidays + restricted/optional holidays.
+Work Mode & Shift Policy:
+Hybrid + Work From Home (WFH)
+Shift Timings: 10:00 AM – 7:00 PM IST (9-hour shift including break, 15-minute grace window until 10:15 AM IST, automatic late-mark flagging, overtime calculation after 7:00 PM IST, weekly Hybrid In-Office vs. WFH planner).
+Strict 4-Role RBAC Hierarchy:
+SUPER_ADMIN — Unrestricted system governance, security/audit logs, org & statutory settings, payroll finalization/unlock, role assignment, full Admin Portal + AI Command Center.
+HR_MANAGER — Full employee lifecycle, ATS/recruitment, onboarding/offboarding, leave/attendance policies, payroll runs, performance cycles, expenses, assets, helpdesk, LMS, and HR AI analytics.
+TEAM_LEAD — Access to own profile plus direct/indirect reporting team: approve team leaves & expenses, manage team hybrid WFH/office rosters, conduct team OKR reviews, monitor team attendance and burnout alerts.
+EMPLOYEE — Strict self-service access only (own attendance, leaves, payslips, OKRs, expenses, assigned IT assets, helpdesk tickets, LMS courses, company directory view, and personal AI Copilot).
+4. COMPLETE HRMS MODULES (BUILD ALL 11 END-TO-END)
+Every module must have PostgreSQL tables, FastAPI endpoints on the appropriate server(s), Gemini AI integration, and complete Claymorphism UI pages with zero dead routes or "Coming Soon" placeholders:
+Employee Directory & Interactive Org Chart: Search/filter across all 1,000 employees by department, role, work mode (WFH/Hybrid), location, and reporting hierarchy tree.
+Attendance, Hybrid Roster & Shift Management: 10:00 AM – 7:00 PM IST check-in/check-out, WFH vs. Office toggle, hybrid desk schedule, attendance regularization requests, late/overtime tracking, and optional webcam Face-ID check-in (with explicit user privacy consent modal, face-capture preview, and reliable local verification fallback).
+Leave Management: Casual Leave (CL), Sick Leave (SL), Earned/Privilege Leave (EL), Comp-Off, Parental Leave, Optional Holidays, real-time balance ledger, team calendar overlap view, and multi-stage Team Lead / HR approval workflow.
+Indian Payroll & Payslips: Salary structure builder, monthly payroll batch processor for all 1,000 employees, PF/ESI/PT/TDS calculation engine, Old vs. New tax regime selector, pre-run AI anomaly detector, payroll lock/publish, and one-click PDF payslip download.
+Recruitment & ATS: Job requisitions, visual drag/status Kanban pipeline (Applied -> Screening -> Technical Round -> HR Round -> Offer -> Hired/Rejected), interview scheduling, and AI resume parser + JD fit scoring.
+Onboarding & Offboarding: Pre-joining checklists, KYC/document verification tracker, IT asset allocation trigger, exit request workflow, exit interview capture, clearance checklist, and Full & Final (FnF) settlement calculator.
+Performance & OKRs: Quarterly objectives & key results, weighted KPI progress bars, self-reviews, Team Lead appraisals, 360 peer feedback, and rating/increment recommendations.
+Expense Claims & Reimbursements: Travel/Internet/WFH-Equipment/Client-Meal claims, policy limit validation, Gemini Vision receipt OCR auto-fill, approval queue, and payroll reimbursement sync.
+IT Asset Management: Inventory of laptops, monitors, peripherals, software licenses; serial numbers, assignment/return history, warranty tracking, and repair status.
+HR & IT Helpdesk: Categorized ticket portal with priority levels, SLA countdown timers, threaded comments, AI auto-triage/routing, and instant policy-grounded suggested resolutions.
+Learning & Development (LMS): IT skill tracks (Cloud, Python, React/TS, AI/ML, Security, POSH compliance), enrollment, progress tracking, certificates, and AI personalized skill-gap recommendations.
+5. GOOGLE GEMINI AI, RAG, AGENTIC ACTIONS, MULTIMODAL & REAL-TIME
+Use the official google-genai Python SDK. Load all AI settings from .env (GEMINI_API_KEY, GEMINI_FLASH_MODEL=gemini-2.5-flash, GEMINI_PRO_MODEL=gemini-2.5-pro, GEMINI_EMBEDDING_MODEL=text-embedding-004). If GEMINI_API_KEY is blank during initial local smoke testing, return clean structured fallback responses with an explicit UI banner prompting the user to add their key so the app never crashes.
+A. Shared AI Core
+PostgreSQL Policy RAG (pgvector with automatic native fallback):
+Attempt CREATE EXTENSION IF NOT EXISTS vector; in PostgreSQL; if the local Windows PostgreSQL installation lacks the pgvector binary, automatically fall back to storing embeddings in DOUBLE PRECISION[] with a PostgreSQL cosine-similarity SQL function so RAG works out-of-the-box on any Windows PostgreSQL install.
+Seed and embed full HR policy documents for Creative Genius Solutions (Leave Policy, Hybrid/WFH 10–7 IST Policy, Indian Payroll & Tax Policy, Expense Policy, IT Asset & Security Policy, POSH & Code of Conduct) so Gemini cites exact policy sections.
+Agentic Function Calling with Human-in-the-Loop Confirmation:
+Define structured Gemini tool declarations for real HRMS actions (apply leave, regularize attendance, submit expense, file helpdesk ticket, update hybrid schedule, generate offer/appraisal letter, schedule interview, create job requisition).
+For every state-changing action, the backend returns a pending_confirmation payload that renders an interactive Claymorphism Confirmation Card in the chat/command UI; the database write executes only when the user clicks Confirm & Execute.
+Real-Time WebSockets:
+Dedicated authenticated WebSocket endpoints on :8001/ws/employee and :8002/ws/admin powering streaming AI tokens, real-time notifications, live attendance check-in feed, and Admin Org Pulse updates.
+Multimodal Capabilities:
+Voice Interaction: Browser Web Speech API (SpeechRecognition + speechSynthesis) integrated into the AI Copilot bar for hands-free voice commands and spoken responses.
+Vision / OCR: Upload receipt images or resumes -> Gemini Vision extracts structured JSON (merchant, GSTIN, invoice date, INR amount, category for receipts; candidate profile, skills, experience, fit score for resumes).
+Webcam Face-ID Attendance: Opt-in browser camera check-in flow with visual alignment ring, consent toggle, snapshot verification, and fallback mode.
+B. Employee Portal — Fully AI-Native & Interactive (:5173 / :8001)
+Command-First Conversational HR Copilot: Persistent interactive AI dock + Ctrl+K global AI command palette that answers policy/data questions, navigates screens, and executes workflows with confirmation cards.
+Personalized Daily AI Brief: Live morning 10:00 AM IST brief showing today's Hybrid/WFH status, pending approvals (for Team Leads), leave balances, upcoming OKR deadlines, and LMS reminders.
+AI Career Path & Skill Coach: Reads employee role, skills, OKR scores, and completed LMS courses to suggest next career level, missing IT skills, and targeted courses.
+AI Wellness & Burnout Assistant: Analyzes late check-outs past 7:00 PM IST, long gaps without leave, and high ticket volume to surface private burnout scores and restorative break/WFH tips.
+Interactive Payslip Explainer & Tax Optimizer: Click any payslip to have Gemini explain every deduction (EPF, PT, TDS) in plain English and compare Old vs. New Indian Tax Regime savings.
+Smart Receipt OCR Expense Assistant: Drag-and-drop receipt photo -> instant form population + policy compliance check.
+C. Admin Portal — Complete AI Command Center (:5174 / :8002)
+Attrition & Flight-Risk Prediction: Computes explainable flight-risk scores (Low, Medium, High, Critical) across all 1,000 employees using overtime hours, attendance variance, tenure, leave patterns, and appraisal trends, with actionable retention plans.
+AI Resume Screening & Candidate Ranking: Bulk/single resume analysis against job descriptions with 0–100 fit score, skill gap breakdown, red/green flags, and custom technical interview questions.
+Payroll Anomaly Detection: Pre-finalization AI scan across all 1,000 payroll records flagging unexpected net-pay swings (>15%), duplicate expense claims, unapproved absences, or PF/ESI/TDS mismatches.
+Natural Language-to-SQL Analytics: Plain-English admin queries -> Gemini generates a single SELECT-only PostgreSQL query validated via strict SQL parser/blocklist and executed via a dedicated read-only PostgreSQL role (cgs_readonly) -> auto-renders both a clean data table and an interactive Recharts/ECharts chart.
+Auto Document & Policy Generator: Generates branded PDF/Markdown Offer Letters, Appointment Letters, Appraisal Letters, Experience Certificates, and HR Policy updates using live employee/company data.
+AI Helpdesk Triage & Live Org Pulse: Real-time department attendance split (WFH vs. Office), active SLA breach alerts, ticket auto-classification, and workforce sentiment pulse.
+6. DATABASE DESIGN, 1,000-EMPLOYEE SEEDING & MAXIMUM SECURITY
+A. Shared PostgreSQL Database (cgs_hrms) Split Across Both Database Folders
+admin\database\:
+init_db.sql: Creates database cgs_hrms, application role cgs_app, and read-only analytics role cgs_readonly (strictly SELECT only on safe non-PII/masked views & tables).
+Alembic migrations + complete normalized schema covering: users, roles, refresh_tokens, mfa_secrets, departments, employees, attendance_logs, hybrid_rosters, leave_types, leave_balances, leave_requests, holidays, salary_structures, payroll_runs, payslips, tax_declarations, job_requisitions, candidates, interviews, onboarding_tasks, offboarding_cases, okr_cycles, okrs, performance_reviews, expense_claims, it_assets, asset_assignments, helpdesk_tickets, ticket_comments, lms_courses, lms_enrollments, hr_policies, policy_chunks, notifications, ai_action_logs, audit_logs.
+admin_views.sql: Materialized/live views for department headcount, attendance trends, payroll aggregates, and attrition risk features.
+seed_1000_employees.py: Deterministic, realistic Indian IT company data generator creating:
+Exactly 1,000 employees across 10 IT departments (Software Engineering, Cloud & DevOps, AI & Data Science, QA & Automation, Product Management, UI/UX Design, HR & People Ops, Finance & Payroll, IT Support, Delivery & Client Success) with authentic Indian names, realistic INR CTC packages by seniority, @creativegeniussolutions.in emails, employee codes CGS-0001 to CGS-1000, and a valid multi-level reporting tree (SUPER_ADMIN -> HR_MANAGER -> TEAM_LEAD -> EMPLOYEE).
+90 days of attendance logs (10:00 AM–7:00 PM IST, Hybrid/WFH mix, realistic overtime/late cases for AI detection), leave balances & requests, 3 months of completed Indian payroll runs + payslips, OKRs, performance reviews, IT assets, expense claims, helpdesk tickets, LMS courses/enrollments, recruitment requisitions/candidates, onboarding/offboarding cases, and seeded HR policy documents with chunks.
+Well-known demo accounts for immediate testing (printed clearly to console and README.md):
+superadmin@creativegeniussolutions.in (SUPER_ADMIN)
+hrmanager@creativegeniussolutions.in (HR_MANAGER)
+teamlead@creativegeniussolutions.in (TEAM_LEAD)
+employee@creativegeniussolutions.in (EMPLOYEE)
+employee\database\:
+rls_policies.sql: PostgreSQL Row-Level Security (RLS) policies on employee-owned tables enforcing app.current_user_id and app.current_user_role so EMPLOYEE only sees/edits their own records and TEAM_LEAD sees own + direct team records.
+employee_views.sql & indexes.sql: Fast self-service views and composite indexes tuned for 1,000+ employees and high-volume attendance/payroll queries.
+B. Dual Python FastAPI Backends
+employee\backend\ (http://localhost:8001):
+Endpoints: /api/v1/auth/* (login, refresh, logout, MFA setup/verify, me), /api/v1/profile/*, /api/v1/directory/*, /api/v1/attendance/* (check-in/out, face-id, hybrid roster, regularization), /api/v1/leaves/*, /api/v1/payroll/my-payslips/* (+ PDF download & tax regime), /api/v1/okrs/*, /api/v1/expenses/* (+ OCR upload), /api/v1/assets/my, /api/v1/helpdesk/*, /api/v1/lms/*, /api/v1/team/* (for TEAM_LEAD), /api/v1/ai/* (copilot chat, confirm action, daily brief, career coach, wellness, payslip explainer, policy RAG), /ws/employee, /health.
+admin\backend\ (http://localhost:8002):
+Endpoints: /api/v1/auth/*, /api/v1/admin/overview/*, /api/v1/admin/employees/* (CRUD, org chart, role management), /api/v1/admin/attendance/*, /api/v1/admin/leaves/*, /api/v1/admin/payroll/* (run batch, anomaly scan, lock, payslips), /api/v1/admin/ats/* (requisitions, candidates, resume AI screen, interviews), /api/v1/admin/lifecycle/* (onboarding/offboarding/FnF), /api/v1/admin/performance/*, /api/v1/admin/expenses/*, /api/v1/admin/assets/*, /api/v1/admin/helpdesk/*, /api/v1/admin/lms/*, /api/v1/admin/policies/* (upload/re-embed RAG), /api/v1/admin/audit-logs/*, /api/v1/admin/ai/* (attrition predictor, resume ranker, payroll anomaly detector, read-only NL-to-SQL + chart spec generator, document/letter generator, helpdesk triage), /ws/admin, /health.
+C. Enterprise Security Baseline
+Password Hashing: Argon2id (argon2-cffi).
+Tokens & Sessions: Short-lived JWT Access Token (15 min, HS256/RS256) + Rotating Refresh Token stored in HttpOnly, SameSite=Lax, Path=/ cookie with SHA-256 hashed token family tracking and reuse detection/revocation in PostgreSQL.
+TOTP MFA (2FA): Full RFC 6238 TOTP enrollment via pyotp + QR code + recovery codes (optional toggle on first login for seeded demo accounts, mandatory enforcement toggleable in Super Admin security settings).
+Defense-in-Depth Authorization: Strict FastAPI RBAC guards plus per-request PostgreSQL RLS session variables (SET LOCAL app.current_user_id, SET LOCAL app.current_user_role).
+PII Protection: Application-level Fernet AES-128/256 authenticated encryption (cryptography) for sensitive columns (PAN, masked Aadhaar, bank account numbers) with masked API display (e.g., XXXXXX1234).
+Hardening: Strict CORS restricted exclusively to http://localhost:5173 and http://localhost:5174, security response headers (Content-Security-Policy, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy), rate limiting via slowapi on auth and AI routes, strict Pydantic v2 schemas, parameterized queries everywhere, and append-only audit_logs capturing logins, role changes, payroll locks, and AI actions.
+D. Environment Configuration (.env.example & .env)
+Generate .env.example (and working local .env templates with generated dev secrets) in both employee\backend\ and admin\backend\ containing:
+APP_ENV=development
+PORT=8001 # (8002 for admin)
+DATABASE_URL=postgresql+asyncpg://cgs_app:cgs_secure_pass@localhost:5432/cgs_hrms
+READONLY_DATABASE_URL=postgresql+asyncpg://cgs_readonly:cgs_readonly_pass@localhost:5432/cgs_hrms
+JWT_SECRET_KEY=<generated-64-char-hex>
+JWT_REFRESH_SECRET_KEY=<generated-64-char-hex>
+PII_ENCRYPTION_KEY=<generated-fernet-key>
+ACCESS_TOKEN_EXPIRE_MINUTES=15
+REFRESH_TOKEN_EXPIRE_DAYS=7
+ALLOWED_ORIGINS=http://localhost:5173,http://localhost:5174
+GEMINI_API_KEY=
+GEMINI_FLASH_MODEL=gemini-2.5-flash
+GEMINI_PRO_MODEL=gemini-2.5-pro
+GEMINI_EMBEDDING_MODEL=text-embedding-004
+TIMEZONE=Asia/Kolkata
+7. FUTURISTIC CLAYMORPHISM UI & FRONTEND STACK
+Stack (Both Frontends): React 18+ + TypeScript (strict) + Vite + Tailwind CSS + Framer Motion + Recharts + ECharts + Lucide Icons.
+Futuristic Claymorphism Design Tokens (Create Shared Design System in Both Apps):
+Dark Futuristic Clay (Default):
+Canvas: #0D111F with subtle deep radial indigo/cyan ambient gradient.
+Clay Card Surface: #171E34 with border-radius: 24px, border: 1px solid rgba(148, 163, 255, 0.16), outer drop shadow 12px 12px 28px rgba(4, 7, 18, 0.72), -6px -6px 18px rgba(46, 62, 114, 0.16), and inner tactile highlight inset 3px 3px 8px rgba(165, 180, 252, 0.14), inset -4px -4px 10px rgba(5, 8, 20, 0.65).
+Accents: Electric Cyan (#22D3EE), Neon Indigo (#818CF8), Aurora Mint (#34D399), Solar Amber (#FBBF24), Coral Rose (#FB7185).
+Soft Futuristic Light Clay (1-Click Theme Toggle):
+Canvas: #EAF0FA.
+Clay Card Surface: #F4F7FE with border-radius: 24px, border: 1px solid rgba(255, 255, 255, 0.85), outer shadow 12px 12px 24px rgba(163, 177, 206, 0.45), -8px -8px 20px rgba(255, 255, 255, 0.9), inner tactile highlight inset 4px 4px 10px rgba(255, 255, 255, 0.95), inset -4px -4px 10px rgba(174, 190, 222, 0.35).
+Interactive Clay Motion (Framer Motion): Tactile spring press on clay buttons (whileHover={{ y: -2, scale: 1.01 }}, whileTap={{ scale: 0.97 }}), smooth tab pills, animated KPI counters, clay skeleton loaders, and slide-over AI Copilot drawer.
+Domain-Relevant Functional Visuals: Use real Recharts & ECharts visualizations everywhere (Hybrid vs. WFH radial gauges, 10–7 IST attendance heatmaps, CTC/tax breakdown charts, interactive org chart nodes, ATS Kanban boards, attrition risk scatter/bar matrices, live NL-to-SQL dynamic charts). Avoid generic decorative abstract 3D blobs.
+Global UX: Persistent Ctrl+K AI Command Palette, Voice Mic button, live WebSocket notification bell, responsive clay sidebar, role badge, and instant theme toggle.
+8. NATIVE WINDOWS LAUNCHER & END-TO-END VERIFICATION
+Create C:\Users\Support\Desktop\3 tier\setup-db.ps1 to initialize cgs_hrms, apply admin\database migrations & views, apply employee\database RLS & views, and run seed_1000_employees.py.
+Create C:\Users\Support\Desktop\3 tier\start-all.ps1 to verify PostgreSQL is running and launch all 4 native processes cleanly in dedicated PowerShell windows/jobs:
+Employee Backend (uvicorn app.main:app --port 8001 --reload)
+Admin Backend (uvicorn app.main:app --port 8002 --reload)
+Employee Frontend (npm run dev -- --port 5173)
+Admin Frontend (npm run dev -- --port 5174)
+Mandatory Final Verification Before Finishing:
+Verify exact directory layout under C:\Users\Support\Desktop\3 tier and confirm zero Docker/container/DevOps files exist.
+Verify PostgreSQL tables, RLS policies, and confirm SELECT COUNT(*) FROM employees; equals 1000.
+Run backend automated pytest tests covering health, login, JWT refresh rotation, RBAC isolation, RLS enforcement, Indian payroll math, and NL-to-SQL read-only guardrails.
+Run npm run build (TypeScript + Vite production check) on both employee\frontend and admin\frontend with zero TypeScript or bundler errors.
+Start all services locally, verify /health on :8001 and :8002, and if Playwright MCP is available, inspect rendered Employee (:5173) and Admin (:5174) Claymorphism dashboards to verify zero console/runtime errors.
+Output a concise final summary with demo credentials, exact local URLs, .env instructions for GEMINI_API_KEY, and the one-line PowerShell command to launch everything.
+Start immediately at C:\Users\Support\Desktop\3 tier and execute through full verification.

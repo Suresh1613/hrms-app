@@ -1,0 +1,17 @@
+# secrets - only the *.env.example templates belong in version control
+.env
+.env.*
+!.env.example
+
+# environments, dependencies, build output
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# caches and tool output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.playwright-mcp/
+*.log
